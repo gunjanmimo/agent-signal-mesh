@@ -1,0 +1,21 @@
+[project]
+name = "agent-signal-mesh"
+version = "0.1.0"
+description = "Small event-driven agent runtime reference implementation"
+requires-python = ">=3.12"
+dependencies = [
+  "aiokafka>=0.12,<1",
+  "asyncpg>=0.30,<1",
+  "fastapi>=0.115,<1",
+  "httpx>=0.28,<1",
+  "pydantic>=2.10,<3",
+  "redis>=5.2,<7",
+  "uvicorn[standard]>=0.34,<1",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

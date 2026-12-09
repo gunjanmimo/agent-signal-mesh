@@ -1,0 +1,16 @@
+{
+  "event_type": "order.cancelled",
+  "event_version": 1,
+  "event_id": "4e5e9d3b-8db0-4b9b-a177-5d19e0b15e48",
+  "occurred_at": "2026-12-09T09:05:00Z",
+  "entity_keys": {
+    "order_id": "ORD-501",
+    "technician_id": "TECH-1025"
+  },
+  "payload": {
+    "appointment_start": "2026-12-09T13:00:00Z",
+    "appointment_end": "2026-12-09T15:00:00Z",
+    "reason_code": "CUSTOMER_CANCELLED",
+    "confirmed_by_source": true
+  }
+}

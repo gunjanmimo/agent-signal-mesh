@@ -1,0 +1,15 @@
+{
+  "event_type": "technician.job_completed",
+  "event_version": 1,
+  "event_id": "6b19dd80-1f91-4ad0-9cb8-51ea581f7f62",
+  "occurred_at": "2026-12-09T10:12:00Z",
+  "entity_keys": {
+    "technician_id": "TECH-1024",
+    "order_id": "ORD-101",
+    "route_id": "ROUTE-1024-20261209"
+  },
+  "payload": {
+    "actual_duration_minutes": 72,
+    "completion_status": "completed"
+  }
+}

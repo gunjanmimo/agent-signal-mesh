@@ -1,0 +1,13 @@
+{
+  "event_type": "technician.breakdown_reported",
+  "event_version": 1,
+  "event_id": "b679d253-015b-4a51-b7b1-b0f8e22c2c1e",
+  "occurred_at": "2026-12-09T08:42:11Z",
+  "entity_keys": {
+    "technician_id": "TECH-1024"
+  },
+  "payload": {
+    "breakdown_type": "vehicle_unavailable",
+    "affected_order_ids": ["ORD-101", "ORD-102"]
+  }
+}
